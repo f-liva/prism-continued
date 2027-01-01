@@ -17,7 +17,7 @@ CaperRidgeCitySign:
 	done
 
 CaperRidgeLabSign:
-	ctxt "Lab. del Prof. Ilk"
+	ctxt "Lab del Prof. Ilk"
 	done
 
 CaperRidgeNPC1:

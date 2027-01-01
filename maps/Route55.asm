@@ -15,9 +15,9 @@ Route55HiddenItem:
 	db GOLD_TOKEN
 
 Route55DirectionsSign:
-	ctxt "Catena del Boulder"
-	next "<UP>  Sottopasso moli"
-	next "<UP><LEFT> TorreArcobaleno"
+	ctxt "Catena Boulder"
+	next "<UP>  Sottopasso"
+	next "<UP><LEFT> T. Arcobaleno"
 	next "<UP><RIGHT> Monte Boulder"
 	next "<DOWN>  Merson City"
 	done

@@ -34,7 +34,7 @@ EagulouCityExpansionSign:
 EagulouCityHousePlotSign:
 	ctxt "VENDESI"
 	nl   ""
-	next "Lotto fronte mare."
+	next "Terreno sul mare."
 	next "Per chi ama"
 	next "l'acqua!"
 	done

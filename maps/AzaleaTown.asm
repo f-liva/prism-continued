@@ -19,9 +19,8 @@ AzaleaTownGymSign:
 	next "Capopalestra:"
 	next "Raffaello"
 	nl   ""
-	next "L'enciclopedia"
-	next "vivente di #mon"
-	next "Coleottero"
+	next "Enciclopedia viva"
+	next "dei Coleotteri"
 	done
 
 AzaleaTownTownSign:

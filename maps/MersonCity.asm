@@ -21,8 +21,8 @@ MersonCityGymSign:
 	done
 
 MersonCityCitySign:
-	ctxt "Il piccolo"
-	next "crepaccio roccioso"
+	ctxt "Una piccola"
+	next "gola rocciosa"
 	done
 
 MersonCityNPC1:

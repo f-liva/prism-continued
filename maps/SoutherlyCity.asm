@@ -68,9 +68,9 @@ SoutherlyCityRunwayGuard:
 	done
 
 SoutherlyCityTeleporter:
-	ctxt "La nuova linea del"
-	next "Magnetotreno è"
-	next "ora aperta!"
+	ctxt "La nuova linea"
+	next "del Magnetotreno"
+	next "è ora aperta!"
 	nl   ""
 	next "<DOWN> Snodo Trasporti"
 	done

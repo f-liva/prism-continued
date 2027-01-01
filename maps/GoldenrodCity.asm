@@ -20,8 +20,7 @@ GoldenrodCity_GymSign:
 	next "Chiara"
 	nl   ""
 	next "La ragazza"
-	next "incredibilmente"
-	next "carina!"
+	next "super carina!"
 	done
 
 GoldenrodCity_CitySign:

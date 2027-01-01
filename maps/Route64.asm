@@ -14,14 +14,14 @@ Route64SilphWarehouseSign:
 
 Route64NaljoBorderSign:
 	ctxt "<UP> Confine Naljo"
-	next "  (Moli di Acania)"
+	next "  (Moli Acania)"
 	next "<RIGHT> Hayward City"
 	done
 
 Route64NaljoBorderInfoSign:
 	ctxt "Moli Occidentali"
 	next "<LEFT> Confine Naljo"
-	next "  (Moli di Acania)"
+	next "  (Moli Acania)"
 	next "<RIGHT> Hayward City"
 	done
 

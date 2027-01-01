@@ -15,8 +15,8 @@ SaxifrageIslandHiddenItem:
 	db REVIVE
 
 SaxifrageIslandDescriptionSign:
-	ctxt "Isola a difesa dei"
-	next "cittadini dai"
+	ctxt "Isola a difesa"
+	next "dei cittadini dai"
 	next "criminali perico-"
 	next "losi"
 	done

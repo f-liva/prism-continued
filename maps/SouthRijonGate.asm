@@ -17,8 +17,8 @@ SouthRijonGateDirectionsSign:
 
 SouthRijonGateBorderSign:
 	signpostheader 2
-	ctxt "Confine chiuso per"
-	next "colpa di un virus"
+	ctxt "Confine chiuso"
+	next "per un virus"
 	next "contagioso."
 	nl   ""
 	next "Su la mascherina!"

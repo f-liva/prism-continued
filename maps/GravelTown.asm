@@ -22,7 +22,7 @@ GravelTown_LabSign:
 
 GravelTown_TownSign:
 	ctxt "Un tranquillo"
-	next "paese di montagna."
+	next "paese montano."
 	done
 
 GravelTown_CaveSign:
